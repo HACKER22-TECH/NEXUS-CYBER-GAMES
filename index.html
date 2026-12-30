@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXUS CYBER GAMES — jogos, comunidade e diversão em um só lugar.">
+  <title>NEXUS CYBER GAMES</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span class="brand-mark">N</span><span>NEXUS <b>CYBER</b><small>GAMES</small></span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="nav-links">
+      <a href="#inicio">Início</a><a href="#jogos">Jogos</a><a href="#comunidade">Comunidade</a><a href="#loja">Loja</a>
+    </nav>
+    <div class="top-actions"><button class="btn btn-ghost" data-open-login>Entrar</button><button class="btn btn-primary" data-open-register>Criar conta</button></div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> SUA NOVA DIMENSÃO GAMER</div>
+        <h1>JOGUE ALÉM<br>DO <span>LIMITe.</span></h1>
+        <p>Entre no universo NEXUS: descubra jogos, encontre sua comunidade e prepare-se para o próximo nível.</p>
+        <div class="hero-actions"><a class="btn btn-primary btn-large" href="#jogos">Explorar jogos <span>↗</span></a><button class="btn btn-ghost btn-large" data-open-register>Começar agora</button></div>
+        <div class="hero-stats"><div><strong>01</strong><small>UM NOVO UNIVERSO</small></div><div><strong>∞</strong><small>POSSIBILIDADES</small></div><div><strong>24/7</strong><small>NO SEU RITMO</small></div></div>
+      </div>
+      <div class="hero-art" aria-label="Arte futurista abstrata"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="core"><span>N</span><small>CYBER<br>GAMES</small></div><div class="floating-tag tag-top">SYSTEM ONLINE</div><div class="floating-tag tag-bottom">LEVEL UP YOUR GAME</div></div>
+    </section>
+
+    <section class="section-wrap games-section" id="jogos">
+      <div class="section-heading"><div><div class="eyebrow">ESCOLHA SUA PRÓXIMA MISSÃO</div><h2>EXPLORE OS <span>JOGOS</span></h2></div><span class="section-index">01 / GAMES</span></div>
+      <div class="game-grid">
+        <article class="game-card game-purple"><div class="game-art art-arcade"><span>01</span><b>PIXEL<br>ARENA</b></div><div class="game-info"><div><h3>Pixel Arena</h3><p>Ação • Arcade</p></div><span class="status">EM BREVE</span></div></article>
+        <article class="game-card game-blue"><div class="game-art art-race"><span>02</span><b>NEON<br>RUSH</b></div><div class="game-info"><div><h3>Neon Rush</h3><p>Corrida • Velocidade</p></div><span class="status">EM BREVE</span></div></article>
+        <article class="game-card game-pink"><div class="game-art art-puzzle"><span>03</span><b>BLOCK<br>VERSE</b></div><div class="game-info"><div><h3>Block Verse</h3><p>Puzzle • Estratégia</p></div><span class="status">EM BREVE</span></div></article>
+      </div>
+    </section>
+
+    <section class="community section-wrap" id="comunidade"><div class="community-symbol">✳</div><div><div class="eyebrow">JUNTOS SOMOS MAIS FORTES</div><h2>SUA EQUIPE.<br><span>SUA JORNADA.</span></h2><p>Um espaço para jogadores se conectarem, compartilharem experiências e construírem novas amizades.</p><button class="btn btn-primary" data-open-register>Entrar para a comunidade ↗</button></div></section>
+    <section class="store section-wrap" id="loja"><div><div class="eyebrow">EQUIPAMENTO DE ELITE</div><h2>LOJA <span>NEXUS</span></h2><p>Personalize sua experiência gamer. Novidades em breve.</p></div><div class="store-panel"><span>✦</span><strong>SEU PRÓXIMO<br>UPGRADE COMEÇA AQUI</strong><small>LOJA EM DESENVOLVIMENTO</small></div></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#inicio"><span class="brand-mark">N</span><span>NEXUS <b>CYBER</b><small>GAMES</small></span></a><p>© <span id="year"></span> NEXUS CYBER GAMES. Todos os direitos reservados.</p><a href="#inicio">VOLTAR AO TOPO ↑</a></footer>
+
+  <dialog class="auth-dialog" id="auth-dialog">
+    <button class="dialog-close" id="dialog-close" aria-label="Fechar">×</button>
+    <div class="eyebrow">BEM-VINDO AO NEXUS</div><h2 id="dialog-title">ENTRAR</h2>
+    <p id="dialog-description">Acesse sua conta para continuar sua jornada.</p>
+    <form id="auth-form"><label for="email">E-mail</label><input id="email" type="email" placeholder="voce@email.com" required><label for="password">Senha</label><input id="password" type="password" minlength="6" placeholder="Mínimo de 6 caracteres" required><button class="btn btn-primary submit-btn" type="submit">Continuar</button></form>
+    <p class="form-note" id="form-note">Esta é apenas a interface inicial. O cadastro real será ativado na integração com o Supabase.</p>
+  </dialog>
+</body>
+</html>
